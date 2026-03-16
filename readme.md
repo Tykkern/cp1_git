@@ -1,4 +1,3 @@
 first str
-second str
 third str
-Мега важная строка
+changed in master
